@@ -1,4 +1,4 @@
-# 🧠 AI-Based Exam Anxiety Detector
+# AI-BASED EXAM ANXIETY DETECTOR
 
 > An intelligent mental-wellness support system that identifies and categorizes exam-related anxiety from student-generated text using BERT-based NLP.
 
